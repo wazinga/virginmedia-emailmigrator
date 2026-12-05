@@ -15,7 +15,7 @@ if errorlevel 1 goto :fail
 
 echo.
 echo ================================================================
-echo  Done! Your program is:  dist\MailMigrator.exe
+echo  Done! Your program is:  dist\WazingasMailMigrator.exe
 echo  Double-click it to run. It saves its progress and the failed-
 echo  emails spreadsheet in the same folder as the .exe.
 echo ================================================================
