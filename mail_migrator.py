@@ -4,7 +4,7 @@ Mail Migrator
 Copyright (c) 2026 wazinga (https://github.com/wazinga). All rights reserved.
 
 Mail Migrator - copy all mail from an old IMAP account into matching folders on a new account
-(old 'Shooting' -> new 'virginmedia-Shooting', old Inbox -> new 'virginmedia-inbox').
+(old 'hobbies' -> new 'virginmedia-hobbies', old Inbox -> new 'virginmedia-inbox').
 
 Interactive: it asks for the old and new email addresses and passwords, shows them back
 to you for checking, tests both logins, tells you how many emails will be copied and asks
