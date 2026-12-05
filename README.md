@@ -37,7 +37,7 @@ it will work between any two providers that offer IMAP.
   Python 3.9 or newer).
 - **IMAP access** to both email accounts.
 - An **app password** for each account (normal passwords usually don't work):
-  - **Virgin Media / ntlworld:** create an *email app password* in your
+  - **Virgin Media hosted emails:** create an *email app password* in your
     My Virgin Media account (Account Settings > Identity & Security Settings >
     Manage your products > Manage email app password - menu names may change,
     so check Virgin Media's help pages).
