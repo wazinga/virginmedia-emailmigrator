@@ -1,6 +1,6 @@
 @echo off
 REM ------------------------------------------------------------------
-REM Builds MailMigrator.exe from mail_migrator.py (run this on Windows).
+REM Builds WazingasMailMigrator.exe from mail_migrator.py (run this on Windows).
 REM Needs Python from python.org (tick "Add python.exe to PATH" when installing).
 REM Keep this file and mail_migrator.py in the same folder.
 REM ------------------------------------------------------------------
@@ -10,7 +10,7 @@ py -m pip install --upgrade pip
 py -m pip install pyinstaller openpyxl
 if errorlevel 1 goto :fail
 
-py -m PyInstaller --onefile --console --name MailMigrator mail_migrator.py
+py -m PyInstaller --onefile --console --name WazingasMailMigrator mail_migrator.py
 if errorlevel 1 goto :fail
 
 echo.
