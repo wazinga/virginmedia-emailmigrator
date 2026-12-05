@@ -33,7 +33,7 @@ it will work between any two providers that offer IMAP.
 
 ## What you need
 
-- A computer running Windows, macOS or Linux (any Windows version that can run
+- A computer running Windows (any Windows version that can run
   Python 3.9 or newer).
 - **IMAP access** to both email accounts.
 - An **app password** for each account (normal passwords usually don't work):
