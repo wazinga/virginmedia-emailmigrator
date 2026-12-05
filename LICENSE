@@ -1,0 +1,133 @@
+MAIL MIGRATOR - SOFTWARE LICENCE AGREEMENT
+
+Copyright (c) 2026 wazinga (https://github.com/wazinga). All rights reserved.
+
+IMPORTANT - PLEASE READ CAREFULLY. By downloading, installing, copying or using
+Wazinga's Mail Migrator (the "Software") you agree to these terms. If you do not agree to
+them, do not use the Software.
+
+1. OWNERSHIP
+
+   The Software - including its source code, compiled programs, documentation
+   and the name "Wazinga's Mail Migrator" - is owned by wazinga (the "Owner") and is
+   protected by copyright and other laws. The Software is licensed, not sold.
+   No rights are granted to you except those expressly stated in this licence.
+
+2. LICENCE TO USE
+
+   Subject to these terms, and to any payment or other conditions of the
+   licence you obtained from the Owner (for example, the purchase of a licence
+   for a number of mailboxes), the Owner grants you a personal, non-exclusive,
+   non-transferable, revocable licence to install and use the Software on
+   computers that you own or control, solely to copy, check and organise email
+   in mailboxes that you own or are authorised to manage.
+
+   You may not use the Software without a valid licence from the Owner.
+
+3. VIEWING THE SOURCE CODE
+
+   The source code is made visible so that people can check what the Software
+   does with their data (for example, that it connects only to the mail
+   servers they enter). You may read and inspect the source code for that
+   purpose. Viewing the source code does not give you any licence to use,
+   copy, modify or distribute it.
+
+   GitHub's Terms of Service allow other users to view and fork public
+   repositories within GitHub. Those permissions come from GitHub's terms and
+   are limited to what they say; nothing in this licence grants you any
+   further rights.
+
+4. RESTRICTIONS
+
+   Except where the Owner has given written permission, or where the law does
+   not allow these restrictions to apply, you must not, and must not allow
+   anyone else to:
+
+   (a) copy, reproduce or redistribute the Software, or any part of it, in
+       source or compiled form;
+   (b) modify, adapt, translate or create derivative works based on the
+       Software;
+   (c) sell, rent, lease, sublicense, publish or otherwise make the Software,
+       or any licence key or download link for it, available to other people;
+   (d) use the Software to provide a service to other people (for example, a
+       paid email migration service) unless your licence expressly allows it;
+   (e) remove or change any copyright, trademark or other notice in the
+       Software, including the notice shown when the program starts;
+   (f) reverse engineer, decompile or disassemble the Software, or try to
+       discover its source code from a compiled version, except to the extent
+       that the law gives you the right to do so despite this restriction; or
+   (g) use the Software for any unlawful purpose, or to access a mailbox you
+       are not authorised to access.
+
+5. YOUR EMAIL, PASSWORDS AND FILES
+
+   The Software is designed to run on your own computer and to connect only
+   to the mail servers whose details you enter. It does not ask you to send
+   your email or passwords to the Owner.
+
+   The Software saves progress files, logs and spreadsheets on your computer.
+   These contain details of your emails (such as senders, recipients, subjects
+   and dates). Keeping them private is your responsibility.
+
+   You are responsible for making sure you are entitled to access the
+   mailboxes you use the Software with, for keeping your passwords secure, and
+   for following the terms and limits of your email providers, including any
+   limits on automated access and on the amount of data that can be uploaded.
+
+6. THIRD-PARTY COMPONENTS
+
+   The Software uses third-party open-source components that are licensed
+   under their own terms. They are listed in THIRD_PARTY_NOTICES.md. Those
+   terms apply to those components only and not to the rest of the Software.
+
+7. NO WARRANTY
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE AND NON-INFRINGEMENT. THE OWNER DOES NOT PROMISE THAT
+   THE SOFTWARE WILL BE ERROR-FREE OR WILL COPY EVERY EMAIL. Moving email
+   between providers can go wrong for reasons outside the Owner's control, so
+   you should keep your own backup of anything important.
+
+   Nothing in this licence excludes or limits any liability or any right that
+   cannot be excluded or limited by law, including liability for fraud, for
+   death or personal injury caused by negligence, and your statutory rights as
+   a consumer.
+
+8. LIMITATION OF LIABILITY
+
+   Subject to section 7, and to the extent the law allows, the Owner is not
+   liable for any loss of or damage to emails or other data, loss of profit,
+   or any indirect or consequential loss, arising from your use of, or
+   inability to use, the Software. The Owner's total liability to you in
+   connection with the Software is limited to the amount you paid the Owner
+   for the Software in the 12 months before the claim arose.
+
+9. TERMINATION
+
+   This licence ends automatically if you break any of its terms. When it
+   ends you must stop using the Software and delete all copies of it. The
+   Owner may also end the licence by written notice if you are in breach.
+   Sections 1, 4, 7, 8 and 11 continue to apply after the licence ends.
+
+10. TRADEMARKS AND NO AFFILIATION
+
+   Virgin Media, ntlworld, Blueyonder, Google, Gmail and any other product or
+   company names mentioned in the Software or its documentation are the
+   trademarks of their respective owners. The Software is independent. It is
+   not affiliated with, endorsed by or sponsored by any of those companies.
+
+11. GENERAL
+
+   (a) These terms are the whole agreement between you and the Owner about the
+       Software.
+   (b) If any part of these terms is found to be unenforceable, the rest
+       remains in force.
+   (c) The Owner may issue new versions of the Software under updated terms.
+   (d) These terms are governed by the law of England and Wales, and the courts
+       of England and Wales have jurisdiction, but nothing here removes any
+       mandatory consumer rights you have in the country where you live.
+
+12. CONTACT
+
+   wazinga - https://github.com/wazinga
