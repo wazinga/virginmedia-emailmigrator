@@ -66,7 +66,7 @@ Go to the **Releases** page of this repository, download the file for your
 computer and unzip it. Double-click the program to run it.
 
 **Option C - build your own program**
-Windows: double-click `build_exe.bat`. The result appears
+(Windows only) download mail_migrator.py and build_exe.bat. Put them both in a file together and double-click `build_exe.bat`. The result appears
 in the `dist` folder.
 
 ## Using it, step by step
