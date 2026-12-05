@@ -4,11 +4,15 @@
 account to a new one, check that every email arrived, and keep a colour-coded
 Excel log of it all.**
 
-Built for people leaving a Virgin Media hosted email address for Gmail, but
-it will work between any two providers that offer IMAP.
+Built for people leaving a Virgin Media email address for Gmail, but
+it works between any two providers that offer IMAP.
 
 > Copyright (c) 2026 [wazinga](https://github.com/wazinga). All rights
 > reserved. See [LICENSE](LICENSE).
+
+**Free to use - donations welcome.** Saved you time?
+[Buy me a coffee](https://buymeacoffee.com/wazinga) - see
+[Support this project](#support-this-project).
 
 ---
 
@@ -37,7 +41,7 @@ it will work between any two providers that offer IMAP.
   Python 3.9 or newer).
 - **IMAP access** to both email accounts.
 - An **app password** for each account (normal passwords usually don't work):
-  - **Virgin Media hosted emails:** create an *email app password* in your
+  - **Virgin Media email:** create an *email app password* in your
     My Virgin Media account (Account Settings > Identity & Security Settings >
     Manage your products > Manage email app password - menu names may change,
     so check Virgin Media's help pages).
@@ -57,11 +61,12 @@ python mail_migrator.py
 `openpyxl` is only needed for the Excel files; without it the program writes
 `.csv` files instead.
 
-**Option B - use the ready-made program** (if you were given one or downloaded it from the github repository)
-Double-click `WazingasMailMigrator.exe` (Windows) and follow the prompts.
+**Option B - download the ready-made program**
+Go to the **Releases** page of this repository, download the file for your
+computer and unzip it. Double-click the program to run it.
 
 **Option C - build your own program**
-Windows: double-click `build_exe.bat`, with the python file in the same directory. The result appears
+Windows: double-click `build_exe.bat`. The result appears
 in the `dist` folder.
 
 ## Using it, step by step
@@ -171,11 +176,26 @@ program cannot read email bodies, so treat them as a guide.
 - Use it only on mailboxes you own or are authorised to manage, and follow
   your email providers' terms.
 
+## Support this project
+
+Wazinga's Mail Migrator is **free to use** for your own mailboxes. It is built and looked
+after by one person. If it saved you hours of work or rescued your old emails,
+a small donation is a lovely way to say thank you, and helps keep it maintained
+and improving:
+
+**[Buy me a coffee](https://buymeacoffee.com/wazinga)**
+
+Donations are entirely voluntary and never required. A donation is a gift: it
+does not buy extra rights, support or updates, and it does not change the terms
+of the [LICENSE](LICENSE).
+
 ## Licence
 
-Wazinga's Mail Migrator is **not open source**. The source code is visible so you can
-check what it does, but using, copying, modifying or sharing it requires a
-licence from the owner. Read [LICENSE](LICENSE) for the full terms, and
+Wazinga's Mail Migrator is **free to use** for your own mailboxes, but it is **not open
+source**. The source code is visible so you can check what it does. Copying,
+modifying or redistributing it, or using it to run a paid migration service for
+other people, needs the owner's written permission. Please share it by linking
+to this page. Read [LICENSE](LICENSE) for the full terms, and
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for the open-source libraries
 it uses.
 
