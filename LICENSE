@@ -1,4 +1,4 @@
-MAIL MIGRATOR - SOFTWARE LICENCE AGREEMENT
+WAZINGA'S MAIL MIGRATOR - SOFTWARE LICENCE AGREEMENT
 
 Copyright (c) 2026 wazinga (https://github.com/wazinga). All rights reserved.
 
@@ -13,16 +13,19 @@ them, do not use the Software.
    protected by copyright and other laws. The Software is licensed, not sold.
    No rights are granted to you except those expressly stated in this licence.
 
-2. LICENCE TO USE
+2. LICENCE TO USE - FREE OF CHARGE
 
-   Subject to these terms, and to any payment or other conditions of the
-   licence you obtained from the Owner (for example, the purchase of a licence
-   for a number of mailboxes), the Owner grants you a personal, non-exclusive,
-   non-transferable, revocable licence to install and use the Software on
-   computers that you own or control, solely to copy, check and organise email
-   in mailboxes that you own or are authorised to manage.
+   Subject to these terms, the Owner grants you a free, personal,
+   non-exclusive, non-transferable, revocable licence to download, install and
+   use the Software on computers that you own or control, solely to copy,
+   check and organise email in mailboxes that you own or are authorised to
+   manage. No payment is required to use the Software.
 
-   You may not use the Software without a valid licence from the Owner.
+   The Owner welcomes donations (for example through
+   https://buymeacoffee.com/wazinga), but they are entirely voluntary. A
+   donation is a gift. It is not a payment for the Software or for support,
+   and it does not give you any additional rights, or any right to support or
+   to updates, whether or not you have made one.
 
 3. VIEWING THE SOURCE CODE
 
@@ -44,13 +47,18 @@ them, do not use the Software.
    anyone else to:
 
    (a) copy, reproduce or redistribute the Software, or any part of it, in
-       source or compiled form;
+       source or compiled form, other than the copies needed to install and
+       run it as allowed by section 2 and one reasonable backup copy;
    (b) modify, adapt, translate or create derivative works based on the
        Software;
-   (c) sell, rent, lease, sublicense, publish or otherwise make the Software,
-       or any licence key or download link for it, available to other people;
-   (d) use the Software to provide a service to other people (for example, a
-       paid email migration service) unless your licence expressly allows it;
+   (c) sell, rent, lease, sublicense, publish, host the Software for download
+       anywhere else, or otherwise make it available to other people. If you
+       want to share it, please send people to the Owner's official page at
+       https://github.com/wazinga so that they get the latest version and the
+       correct terms;
+   (d) use the Software to provide a paid or commercial service to other
+       people (for example, a paid email migration service) without the
+       Owner's written permission;
    (e) remove or change any copyright, trademark or other notice in the
        Software, including the notice shown when the program starts;
    (f) reverse engineer, decompile or disassemble the Software, or try to
@@ -89,6 +97,9 @@ them, do not use the Software.
    between providers can go wrong for reasons outside the Owner's control, so
    you should keep your own backup of anything important.
 
+   The Owner is not obliged to provide support, updates or fixes, whether or
+   not you have made a donation.
+
    Nothing in this licence excludes or limits any liability or any right that
    cannot be excluded or limited by law, including liability for fraud, for
    death or personal injury caused by negligence, and your statutory rights as
@@ -99,9 +110,10 @@ them, do not use the Software.
    Subject to section 7, and to the extent the law allows, the Owner is not
    liable for any loss of or damage to emails or other data, loss of profit,
    or any indirect or consequential loss, arising from your use of, or
-   inability to use, the Software. The Owner's total liability to you in
-   connection with the Software is limited to the amount you paid the Owner
-   for the Software in the 12 months before the claim arose.
+   inability to use, the Software. Because the Software is provided free of
+   charge, and donations are gifts and not payment for it, the Owner's total
+   liability to you in connection with the Software is limited, to the extent
+   the law allows, to the amount you paid the Owner for it, which is nothing.
 
 9. TERMINATION
 
