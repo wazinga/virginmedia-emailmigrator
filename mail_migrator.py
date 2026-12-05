@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-Mail Migrator
+Wazinga's Mail Migrator
 Copyright (c) 2026 wazinga (https://github.com/wazinga). All rights reserved.
 
-Mail Migrator - copy all mail from an old IMAP account into matching folders on a new account
+Wazinga's Mail Migrator - copy all mail from an old IMAP account into matching folders on a new account
 (old 'hobbies' -> new 'virginmedia-hobbies', old Inbox -> new 'virginmedia-inbox').
 
 Interactive: it asks for the old and new email addresses and passwords, shows them back
@@ -220,11 +220,11 @@ def save_state(state):
 
 
 def dest_folder_for(folder):
-    """Folder on the new account for an old folder: Shooting -> virginmedia-Shooting."""
+    """Folder on the new account for an old folder: Hobbies -> virginmedia-Hobbies."""
     delim = FOLDER_DELIMS.get(folder) or "/"
     parts = folder.split(delim)
     if len(parts) > 1 and parts[0].upper() == "INBOX":
-        parts = parts[1:]            # servers that list folders as INBOX.Shooting
+        parts = parts[1:]            # servers that list folders as INBOX.Hobbies
     elif len(parts) == 1 and parts[0].upper() == "INBOX":
         parts = ["inbox"]
     return DEST_PREFIX + "/".join(parts)
