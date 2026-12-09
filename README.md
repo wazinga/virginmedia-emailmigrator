@@ -76,7 +76,7 @@ in the `dist` folder.
    address and its app password. Typing a password shows nothing on screen. Press enter when finished.
    The mail server is filled in automatically for Virgin Media, Gmail, Yahoo,
    iCloud and AOL addresses; for others the program asks. Press enter to proceed to the next section.
-3. **Check the summary screen** and confirm the details are right and press enter. The program
+3. **Check the summary screen** and type y to confirm the details are correct and press enter. The program
    then tests both logins.
 4. Read the **power warning**, then press Enter. The program counts the emails
    and shows how many will be copied from each folder. Answer `y` to start.
