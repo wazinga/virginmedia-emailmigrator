@@ -91,7 +91,7 @@ in the `dist` folder.
 |---|---|
 | **1 - Copy emails** | Copies everything (or only what is new since last time), confirms arrival, and keeps the Excel log. Safe to run again. |
 | **2 - Retry from a spreadsheet** | Retries the emails listed in a `failed_emails_...` or `not_confirmed_...` spreadsheet made by an earlier run. |
-| **3 - Check the `migrated` folder** | Compares every email in the old account's `migrated` folder with the new account and writes any that did not arrive to `not recieved - requires further investigation.xlsx`. At the end it asks whether to move those emails back to the old Inbox as unread so they can be copied again. |
+| **3 - Check the `migrated` folder** | Compares every email in the old account's `migrated` folder with the new account and writes any that did not arrive to `not recieved - requires further investigation.xlsx`. At the end it asks whether to move those emails back to the old Inbox as unread so they can be copied again. This step is optional, should you want to leave each email in its original folder on the old email address. |
 | **4 - Move emails back to their original folders** | Puts emails from the `migrated` folder back into the folders they came from, working out each folder from the new account and the log. Shows a plan and asks first. |
 
 ## If you need to stop or turn the computer off
