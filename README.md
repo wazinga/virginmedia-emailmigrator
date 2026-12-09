@@ -71,12 +71,12 @@ in the `dist` folder.
 
 ## Using it, step by step
 
-1. Start the program and choose what you want to do (see the menu below).
+1. Start the program and choose what you want to do (see the menu below) by typing in the number and pressing enter.
 2. Enter the **old** email address and its app password, then the **new**
-   address and its app password. Typing a password shows nothing on screen.
+   address and its app password. Typing a password shows nothing on screen. Press enter when finished.
    The mail server is filled in automatically for Virgin Media, Gmail, Yahoo,
-   iCloud and AOL addresses; for others the program asks.
-3. **Check the summary screen** and confirm the details are right. The program
+   iCloud and AOL addresses; for others the program asks. Press enter to proceed to the next section.
+3. **Check the summary screen** and confirm the details are right and press enter. The program
    then tests both logins.
 4. Read the **power warning**, then press Enter. The program counts the emails
    and shows how many will be copied from each folder. Answer `y` to start.
